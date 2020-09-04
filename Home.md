@@ -1,1 +1,1 @@
-Welcome to the daynearby.github.io wiki!
+写一下文章，多总结，积累
