@@ -1,7 +1,7 @@
 在Android 7.1之后添加的新功能，这里就暂且翻译成：快捷方式，简单地理解：在长按应用图标的情况下，在应用图标上显示的快捷方式，该快捷方式可以点击进入Activity，长按拖动创建一个在Launcher上的图标。
   现在市场上已经是有很多应用增加了这项功能，如：印象笔记、支付宝、哔哩哔哩、IT之家、知乎、美团，以上是我的手机安装的应用中看到的，其他的就暂时没了解到，可以看一下效果。
   
- ![支付宝](https://raw.githubusercontent.com/daynearby/BlogBackup/master/source/images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20170910134809.jpg) ![哔哩哔哩](https://raw.githubusercontent.com/daynearby/BlogBackup/master/source/images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20170910134823.png)
+![支付宝](https://raw.githubusercontent.com/daynearby/BlogBackup/master/source/images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20170910134809.jpg)
  
  <!--more-->
  
@@ -97,4 +97,5 @@ boolean updateShortcuts(List<ShortcutInfo> shortcutInfoList);
 这个类的使用还是比较简单的。添加了这项功能的APP，长按的效果跟iOS的3D touch差不多的视觉体验。
 
 最后附上官网地址：https://developer.android.google.cn/reference/android/content/pm/ShortcutManager.html
+
 date: 2017-09-10 20:29:50
