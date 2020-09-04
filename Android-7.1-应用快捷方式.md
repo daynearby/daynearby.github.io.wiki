@@ -96,6 +96,6 @@ boolean updateShortcuts(List<ShortcutInfo> shortcutInfoList);
 
 这个类的使用还是比较简单的。添加了这项功能的APP，长按的效果跟iOS的3D touch差不多的视觉体验。
 
-最后附上官网地址：https://developer.android.google.cn/reference/android/content/pm/ShortcutManager.html
+最后附上：![官网地址](https://developer.android.google.cn/reference/android/content/pm/ShortcutManager.html)
 
 date: 2017-09-10 20:29:50
